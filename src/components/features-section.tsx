@@ -1,6 +1,5 @@
 import {
   FileText,
-  History,
   QrCode,
   Shield,
   UserCheck,
@@ -39,12 +38,6 @@ const features = [
     description:
       "TrustCo giúp bạn quản lý chi tiết từng đơn hàng, từng khách hàng, từng đơn tái tục bảo hiểm cho đến các thông số chi tiết của từng Cộng tác viên tuyến dưới hay đội nhóm của bạn theo thời gian thực, mọi lúc, mọi nơi qua app hay website.",
   },
-  {
-    icon: History,
-    title: "Chi trả thu nhập trọn đời",
-    description:
-      "TrustCo dành ra 10% hoa hồng của mỗi đơn hàng để chia đều cho tất cả các Cộng tác viên trong hệ thống (Thưởng Cộng Đồng). Đặc biệt, TrustCo còn chi trả VĨNH VIỄN 12% tổng hoa hồng của Nhóm con cho người đồng cấp Founder (Thưởng Đồng Cấp).",
-  },
 ];
 
 export function FeaturesSection() {
@@ -65,13 +58,13 @@ export function FeaturesSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="flex flex-wrap justify-center gap-6 lg:gap-8">
           {features.map((feature) => {
             const Icon = feature.icon;
             return (
               <Card
                 key={feature.title}
-                className="border-2 hover:border-primary/50 transition-all duration-300 hover:shadow-lg group bg-card py-0"
+                className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.334rem)] border-2 hover:border-primary/50 transition-all duration-300 hover:shadow-lg group bg-card py-0"
               >
                 <CardContent className="p-6 lg:p-8">
                   <div className="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">

@@ -125,6 +125,15 @@ export function Footer() {
                 </p>
                 <p>Địa chỉ: {siteConfig.address}</p>
                 <p>
+                  Điện thoại:{" "}
+                  <a
+                    href={`tel:${siteConfig.phone}`}
+                    className="hover:text-primary transition-colors"
+                  >
+                    {siteConfig.phone}
+                  </a>
+                </p>
+                <p>
                   Email:{" "}
                   <a
                     href={`mailto:${siteConfig.email}`}
@@ -145,20 +154,24 @@ export function Footer() {
           <div className="relative hidden md:block pr-4">
             <div className="relative flex items-center gap-4">
               <div className="relative transform rotate-[-8deg]">
-                <div className="w-32 h-56 bg-primary rounded-[20px] p-4 flex flex-col items-center justify-center gap-2 shadow-2xl border border-white/20 text-white">
-                  <TrustCoWhiteMark className="w-11 h-11" />
+                <div className="w-32 h-56 bg-primary rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border border-white/20 text-white">
+                  <div className="w-14 h-14 rounded-2xl bg-white p-1.5 shadow-md flex items-center justify-center">
+                    <TrustCoWhiteMark className="w-full h-full" />
+                  </div>
                   <span className="font-bold text-xl tracking-tight">
                     {siteConfig.brandName}
                   </span>
-                  <span className="text-white/75 text-xs">Vietnam</span>
+                  <span className="text-white/75 text-xs">Trust Cover</span>
                 </div>
               </div>
               <div className="relative transform rotate-[8deg] translate-y-8">
                 <div
-                  className="w-32 h-56 rounded-[20px] p-4 flex flex-col items-center justify-center gap-2 shadow-2xl border-2 border-blue-400 text-white"
+                  className="w-32 h-56 rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border-2 border-blue-400 text-white"
                   style={{ backgroundColor: "#FF6B35" }}
                 >
-                  <TrustCoWhiteMark className="w-11 h-11" />
+                  <div className="w-14 h-14 rounded-2xl bg-white p-1.5 shadow-md flex items-center justify-center">
+                    <TrustCoWhiteMark className="w-full h-full" />
+                  </div>
                   <span className="font-bold text-xl tracking-tight">
                     {siteConfig.brandName}
                   </span>

@@ -140,6 +140,13 @@ export default function TermsPage() {
                   className="text-primary hover:underline"
                 >
                   {siteConfig.email}
+                </a>{" "}
+                hoặc số điện thoại{" "}
+                <a
+                  href={`tel:${siteConfig.phone}`}
+                  className="text-primary hover:underline"
+                >
+                  {siteConfig.phone}
                 </a>
                 .
               </p>

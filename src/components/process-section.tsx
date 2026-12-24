@@ -4,9 +4,9 @@ const steps = [
   {
     step: "01",
     icon: UserPlus,
-    title: "Đăng ký & eKYC miễn phí",
+    title: "Đăng ký miễn phí",
     description:
-      "Tạo tài khoản Cộng tác viên chỉ với số điện thoại và xác thực CCCD gắn chip nhanh chóng trong 1 phút.",
+      "Tạo tài khoản Cộng tác viên nhanh chóng chỉ với số điện thoại trong chưa đầy 1 phút.",
   },
   {
     step: "02",

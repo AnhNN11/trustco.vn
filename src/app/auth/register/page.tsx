@@ -46,7 +46,7 @@ export default function RegisterPage() {
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   Chào mừng <strong>{fullName}</strong> gia nhập hệ sinh thái{" "}
                   <strong>{siteConfig.companyName}</strong>. Chúng tôi sẽ gửi
-                  hướng dẫn xác thực eKYC và kích hoạt tài khoản tới số{" "}
+                  hướng dẫn kích hoạt tài khoản tới số{" "}
                   <strong>{phone}</strong>.
                 </p>
                 <div className="flex flex-col gap-2 pt-2">

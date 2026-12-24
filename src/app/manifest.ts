@@ -13,9 +13,9 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: "vi",
     icons: [
       {
-        src: "/icon.svg",
-        sizes: "any",
-        type: "image/svg+xml",
+        src: "/images/trustco-logo-icon.png",
+        sizes: "512x512",
+        type: "image/png",
       },
     ],
   };

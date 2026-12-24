@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, Mail, MapPin, Phone, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
 
@@ -94,6 +94,50 @@ export function ContactSection() {
                 <span>{item}</span>
               </div>
             ))}
+          </div>
+
+          <div className="pt-6 border-t border-border/70 grid sm:grid-cols-3 gap-4 text-left sm:text-center text-sm">
+            <div className="flex sm:flex-col items-start sm:items-center gap-2.5 sm:gap-1.5">
+              <div className="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <MapPin className="size-4" />
+              </div>
+              <div>
+                <p className="font-semibold text-foreground">Địa chỉ công ty</p>
+                <p className="text-muted-foreground leading-snug">
+                  {siteConfig.address}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex sm:flex-col items-start sm:items-center gap-2.5 sm:gap-1.5">
+              <div className="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <Phone className="size-4" />
+              </div>
+              <div>
+                <p className="font-semibold text-foreground">Số điện thoại</p>
+                <a
+                  href={`tel:${siteConfig.phone}`}
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  {siteConfig.phone}
+                </a>
+              </div>
+            </div>
+
+            <div className="flex sm:flex-col items-start sm:items-center gap-2.5 sm:gap-1.5">
+              <div className="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <Mail className="size-4" />
+              </div>
+              <div>
+                <p className="font-semibold text-foreground">Email</p>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="text-muted-foreground hover:text-primary transition-colors break-all"
+                >
+                  {siteConfig.email}
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>

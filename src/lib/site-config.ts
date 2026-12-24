@@ -13,11 +13,12 @@ export const siteConfig = {
   seoTitle:
     "TrustCo Việt Nam — Hệ sinh thái Insurtech AI & Big Data | Công Ty TNHH TrustCo Việt Nam",
   seoDescription:
-    "Công Ty TNHH TrustCo Việt Nam cung cấp nền tảng Insurtech toàn diện cho đại lý & cộng tác viên bảo hiểm. Báo giá nhanh, cấp đơn bảo hiểm ô tô, xe máy, sức khỏe tự động 24/7, eKYC thông minh và nhận hoa hồng tức thì.",
+    "Công Ty TNHH TrustCo Việt Nam cung cấp nền tảng Insurtech toàn diện cho đại lý & cộng tác viên bảo hiểm. Báo giá nhanh, cấp đơn bảo hiểm ô tô, xe máy, sức khỏe tự động 24/7 và nhận hoa hồng tức thì.",
   description:
-    "TrustCo Việt Nam — Nền tảng Insurtech quản lý đại lý & cộng tác viên bảo hiểm toàn diện. Báo giá nhanh bằng AI, cấp đơn điện tử tức thì 24/7, định danh eKYC thông minh cho bảo hiểm ô tô, xe máy và sức khỏe trên mọi thiết bị.",
-  address: "Thành phố Hà Nội, Việt Nam",
-  email: "contact@trustco.vn",
+    "TrustCo Việt Nam — Nền tảng Insurtech quản lý đại lý & cộng tác viên bảo hiểm toàn diện. Báo giá nhanh bằng AI, cấp đơn điện tử tức thì 24/7 cho bảo hiểm ô tô, xe máy và sức khỏe trên mọi thiết bị.",
+  address: "02 đường Vũ Quang, phường Thành Sen, tỉnh Hà Tĩnh",
+  email: "baohiemhatinh96@gmail.com",
+  phone: "0943496397",
   workingHours: "Hỗ trợ trực tuyến 24/7",
   website: "https://trustco.vn",
   social: {
@@ -42,7 +43,7 @@ export const siteConfig = {
       question:
         "Điều kiện để đăng ký trở thành Cộng tác viên bảo hiểm tại TrustCo Việt Nam là gì?",
       answer:
-        "Chỉ cần là công dân Việt Nam từ đủ 18 tuổi trở lên, có Căn cước công dân (CCCD) gắn chip và tài khoản ngân hàng chính chủ. Bạn có thể đăng ký hoàn toàn miễn phí trực tuyến qua website hoặc ứng dụng TrustCo và hoàn tất định danh eKYC chỉ trong vài phút.",
+        "Chỉ cần là công dân Việt Nam từ đủ 18 tuổi trở lên, có Căn cước công dân (CCCD) gắn chip và tài khoản ngân hàng chính chủ. Bạn có thể đăng ký hoàn toàn miễn phí trực tuyến qua website hoặc ứng dụng TrustCo chỉ trong vài phút.",
     },
     {
       question: "Tham gia hệ sinh thái TrustCo có mất phí hay yêu cầu doanh số không?",

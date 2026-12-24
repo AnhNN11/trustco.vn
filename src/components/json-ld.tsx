@@ -11,17 +11,21 @@ export function JsonLd() {
     image: `${siteConfig.website}/images/trustco-logo-full.jpg`,
     description: siteConfig.seoDescription,
     email: siteConfig.email,
+    telephone: siteConfig.phone,
     areaServed: {
       "@type": "Country",
       name: "Vietnam",
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Hà Nội",
+      streetAddress: "02 đường Vũ Quang, phường Thành Sen",
+      addressLocality: "Thành Sen",
+      addressRegion: "Hà Tĩnh",
       addressCountry: "VN",
     },
     contactPoint: {
       "@type": "ContactPoint",
+      telephone: siteConfig.phone,
       email: siteConfig.email,
       contactType: "customer service",
       availableLanguage: ["Vietnamese"],
