@@ -39,7 +39,7 @@ export function ProcessSection() {
     >
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-3">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-teal mb-3">
             Bắt đầu dễ dàng
           </p>
           <h2 className="text-3xl lg:text-5xl font-bold mb-6 text-balance text-foreground">
@@ -64,7 +64,7 @@ export function ProcessSection() {
                   <div className="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
                     <Icon className="size-6" />
                   </div>
-                  <span className="text-3xl font-extrabold text-primary/15 group-hover:text-primary/25 transition-colors">
+                  <span className="text-3xl font-extrabold text-brand-teal/25 group-hover:text-brand-teal/40 transition-colors">
                     {item.step}
                   </span>
                 </div>

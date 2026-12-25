@@ -34,7 +34,7 @@ export default function LoginPage() {
           <CardContent className="p-6 sm:p-8">
             {submitted ? (
               <div className="text-center py-4 space-y-4">
-                <div className="w-14 h-14 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                <div className="w-14 h-14 mx-auto rounded-full bg-brand-teal/15 text-brand-teal flex items-center justify-center">
                   <CheckCircle2 className="size-8" />
                 </div>
                 <h1 className="text-xl font-bold text-foreground">

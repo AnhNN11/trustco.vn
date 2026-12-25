@@ -14,24 +14,24 @@ export function Footer() {
         >
           <path
             d="M0,100 Q100,50 200,100 T400,100"
-            stroke="#60A5FA"
+            stroke="#309898"
             strokeWidth="2"
             fill="none"
-            className="opacity-30"
+            className="opacity-35"
           />
           <path
             d="M0,150 Q100,100 200,150 T400,150"
-            stroke="#60A5FA"
+            stroke="#1868A0"
             strokeWidth="2"
             fill="none"
             className="opacity-30"
           />
           <path
             d="M0,200 Q100,150 200,200 T400,200"
-            stroke="#60A5FA"
+            stroke="#002858"
             strokeWidth="2"
             fill="none"
-            className="opacity-30"
+            className="opacity-25"
           />
         </svg>
       </div>
@@ -154,21 +154,18 @@ export function Footer() {
           <div className="relative hidden md:block pr-4">
             <div className="relative flex items-center gap-4">
               <div className="relative transform rotate-[-8deg]">
-                <div className="w-32 h-56 bg-primary rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border border-white/20 text-white">
+                <div className="w-32 h-56 bg-gradient-to-br from-primary to-brand-ocean rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border border-white/25 text-white">
                   <div className="w-14 h-14 rounded-2xl bg-white p-1.5 shadow-md flex items-center justify-center">
                     <TrustCoWhiteMark className="w-full h-full" />
                   </div>
                   <span className="font-bold text-xl tracking-tight">
                     {siteConfig.brandName}
                   </span>
-                  <span className="text-white/75 text-xs">Trust Cover</span>
+                  <span className="text-white/80 text-xs">Trust Cover</span>
                 </div>
               </div>
               <div className="relative transform rotate-[8deg] translate-y-8">
-                <div
-                  className="w-32 h-56 rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border-2 border-blue-400 text-white"
-                  style={{ backgroundColor: "#FF6B35" }}
-                >
+                <div className="w-32 h-56 rounded-[20px] p-4 flex flex-col items-center justify-center gap-2.5 shadow-2xl border-2 border-white/35 bg-gradient-to-br from-brand-teal to-[#48A8A8] text-white">
                   <div className="w-14 h-14 rounded-2xl bg-white p-1.5 shadow-md flex items-center justify-center">
                     <TrustCoWhiteMark className="w-full h-full" />
                   </div>

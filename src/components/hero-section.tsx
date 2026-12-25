@@ -19,16 +19,19 @@ export function HeroSection() {
       <div className="container mx-auto px-4 lg:px-8 relative">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full text-sm">
-              <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/8 border border-primary/15 rounded-full text-sm">
+              <span className="w-2 h-2 bg-brand-teal rounded-full animate-pulse" />
               <span className="text-primary font-medium">
                 {siteConfig.companyName} • Insurtech AI &amp; Big Data
               </span>
             </div>
 
             <h1 className="text-4xl lg:text-6xl font-bold text-balance leading-tight text-foreground">
-              Hệ sinh thái <span className="text-primary">Insurtech</span> tích
-              hợp dữ liệu lớn và trí tuệ AI
+              Hệ sinh thái{" "}
+              <span className="bg-gradient-to-r from-primary via-brand-ocean to-brand-teal bg-clip-text text-transparent">
+                Insurtech
+              </span>{" "}
+              tích hợp dữ liệu lớn và trí tuệ AI
             </h1>
 
             <p className="text-lg lg:text-xl text-muted-foreground text-pretty leading-relaxed">
@@ -38,7 +41,7 @@ export function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
                 size="lg"
-                className="text-base sm:text-lg h-12 px-6 hover:bg-[#1D4ED8]"
+                className="text-base sm:text-lg h-12 px-6 hover:bg-primary-hover"
                 asChild
               >
                 <Link href="/auth/register">
@@ -92,7 +95,7 @@ export function HeroSection() {
           </div>
 
           <div className="relative">
-            <div className="relative aspect-square lg:aspect-auto lg:h-[600px] rounded-2xl overflow-hidden bg-gradient-to-br from-primary/5 via-blue-50 to-primary/10 p-6 sm:p-8 border border-border/60 shadow-sm">
+            <div className="relative aspect-square lg:aspect-auto lg:h-[600px] rounded-2xl overflow-hidden bg-gradient-to-br from-primary/5 via-brand-teal/10 to-brand-ocean/10 p-6 sm:p-8 border border-border/60 shadow-sm">
               <img
                 src="/images/trustco-insurtech.jpg"
                 alt="Nền tảng Insurtech Công Ty TNHH TrustCo Việt Nam"

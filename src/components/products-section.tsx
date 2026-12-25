@@ -45,7 +45,7 @@ export function ProductsSection() {
     >
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-3">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-teal mb-3">
             Danh mục giải pháp
           </p>
           <h2 className="text-3xl lg:text-5xl font-bold mb-6 text-balance text-foreground">
@@ -72,7 +72,7 @@ export function ProductsSection() {
                   </div>
                   {product.featured && (
                     <div className="absolute top-3 right-3">
-                      <span className="bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full shadow-xs">
+                      <span className="bg-brand-teal text-white text-xs font-semibold px-3 py-1 rounded-full shadow-xs">
                         Nổi bật
                       </span>
                     </div>
@@ -92,7 +92,7 @@ export function ProductsSection() {
                           key={item}
                           className="flex items-center gap-2 text-xs text-foreground/85"
                         >
-                          <Check className="size-3.5 text-primary shrink-0" />
+                          <Check className="size-3.5 text-brand-teal shrink-0" />
                           <span>{item}</span>
                         </li>
                       ))}

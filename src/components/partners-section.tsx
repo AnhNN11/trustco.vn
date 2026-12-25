@@ -91,7 +91,7 @@ export function PartnersSection() {
     <section id="partners" className="py-20 lg:py-32 bg-card scroll-mt-20">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-3">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-teal mb-3">
             Mạng lưới liên kết
           </p>
           <h2 className="text-3xl lg:text-5xl font-bold mb-6 text-balance text-foreground">

@@ -54,7 +54,7 @@ export function ContactSection() {
   return (
     <section id="contact" className="py-20 lg:py-32 bg-background scroll-mt-20">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="max-w-4xl mx-auto text-center space-y-8 bg-gradient-to-br from-primary/5 via-blue-50 to-primary/10 rounded-3xl p-8 sm:p-12 lg:p-16 border-2 border-border">
+        <div className="max-w-4xl mx-auto text-center space-y-8 bg-gradient-to-br from-primary/5 via-brand-teal/10 to-brand-ocean/10 rounded-3xl p-8 sm:p-12 lg:p-16 border-2 border-primary/15">
           <h2 className="text-3xl lg:text-5xl font-bold text-balance leading-tight text-foreground">
             Sẵn sàng chuyển đổi số cùng{" "}
             <span className="text-primary">{siteConfig.brandName}</span>?
@@ -68,7 +68,7 @@ export function ContactSection() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
             <Button
               size="lg"
-              className="text-lg h-12 px-6 hover:bg-[#1D4ED8]"
+              className="text-lg h-12 px-6 hover:bg-primary-hover"
               asChild
             >
               <Link href="/auth/register">
@@ -90,7 +90,7 @@ export function ContactSection() {
           <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-start sm:justify-center gap-4 sm:gap-6 text-sm text-muted-foreground">
             {trustBadges.map((item) => (
               <div key={item} className="flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                <CheckCircle2 className="w-5 h-5 text-brand-teal shrink-0" />
                 <span>{item}</span>
               </div>
             ))}
@@ -144,7 +144,7 @@ export function ContactSection() {
 
       {modalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-primary/40 backdrop-blur-xs p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby="consult-modal-title"
@@ -164,7 +164,7 @@ export function ContactSection() {
 
             {submitted ? (
               <div className="text-center py-6 space-y-4">
-                <div className="w-14 h-14 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                <div className="w-14 h-14 mx-auto rounded-full bg-brand-teal/15 text-brand-teal flex items-center justify-center">
                   <CheckCircle2 className="size-8" />
                 </div>
                 <h3 className="text-xl font-bold text-foreground">

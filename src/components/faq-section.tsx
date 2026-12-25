@@ -15,7 +15,7 @@ export function FaqSection() {
     >
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-3">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-teal mb-3">
             Sổ tay cộng đồng
           </p>
           <h2 className="text-3xl lg:text-5xl font-bold mb-6 text-balance text-foreground">
@@ -50,7 +50,7 @@ export function FaqSection() {
                   </span>
                   <ChevronDown
                     className={cn(
-                      "size-5 text-primary shrink-0 transition-transform duration-200",
+                      "size-5 text-brand-teal shrink-0 transition-transform duration-200",
                       isOpen && "rotate-180"
                     )}
                   />
